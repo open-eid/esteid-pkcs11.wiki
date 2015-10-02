@@ -1,6 +1,6 @@
 Welcome to the esteid-pkcs11 wiki!
 
-### Logging / debuging the pkcs11 driver
+### Logging / debugging the pkcs11 driver
 
 * OS X
 
